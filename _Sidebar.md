@@ -1,4 +1,4 @@
 ## 배포
 
-- [v1](naver.com) / 2022-09-23
-- [v2]() / 2022-09-30
+- [v1](https://github.com/codestates-seb/seb39_main_001/wiki/V1) 
+- [v2]() 
